@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Maddison Cohodas&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 4154, Total Commits  (last year) : 994, Total PRs: 157, Total Issues: 265, Contributed to (last year): 27</desc>
+        <desc id="descId">Total Stars Earned: 4163, Total Commits  (last year) : 1018, Total PRs: 165, Total Issues: 265, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 21.60543453128669;
+        stroke-dashoffset: 17.616547578364372;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >994</text>
+      >1k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >157</text>
+      >165</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
